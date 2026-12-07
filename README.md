@@ -13,6 +13,10 @@ Los cuatro módulos comparten Next.js 15, servicios de servidor y datos de Supab
 
 ---
 
+## Por dónde empezaría
+
+Yo empezaría por revisar un producto ficticio desde la MiniApp y luego cambiaría su categoría desde el panel. Las altas VIP siguen otro recorrido. Dejé los módulos separados en el README para que se vea qué parte lleva el catálogo y cuál comprueba el acceso.
+
 ## Relación entre módulos
 
 VIP Guard es la autoridad sobre `telegram_users`, `subscriptions`, `vip_groups`, invitaciones, expulsiones y operación del grupo. La MiniApp solo consulta ese estado y prepara o registra solicitudes; nunca concede acceso por sí misma.
