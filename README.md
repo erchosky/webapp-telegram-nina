@@ -1,5 +1,10 @@
 # Plataforma Telegram Nina
 
+Aquí la idea es aprovechar Telegram para tener una webapp dentro de la propia aplicación, sin mandar al usuario de un sitio para otro. He separado el bot, los accesos VIP, el catálogo y la parte de administración en módulos.
+
+Desde la MiniApp se puede consultar el catálogo y mostrar interés por productos, y desde el panel se pueden gestionar las categorías y el contenido. El acceso VIP lo controla el servidor y los pagos se validan manualmente.
+
+
 Plataforma modular para gestionar un bot de Telegram, accesos VIP, una MiniApp y el contenido de un catálogo desde paneles de administración.
 
 Los cuatro módulos comparten Next.js 15, servicios de servidor y datos de Supabase. El pago y su validación son manuales; la MiniApp consulta el estado de acceso y no concede permisos por sí sola.
